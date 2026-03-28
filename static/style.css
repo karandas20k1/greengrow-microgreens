@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: #f4fff4;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: #1b5e20;
+    color: white;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(120deg,#66bb6a,#2e7d32);
+    color: white;
+}
+
+.btn {
+    background: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.products {
+    padding: 40px;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.order {
+    padding: 40px;
+    text-align: center;
+}
+
+form input, form select, form textarea {
+    display: block;
+    width: 90%;
+    max-width: 400px;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 20px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.contact {
+    text-align: center;
+    padding: 30px;
+    background: #e8f5e9;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #1b5e20;
+    color: white;
+}
+
+.success {
+    text-align: center;
+    margin-top: 100px;
+}
+
+/* Mobile Responsive */
+@media(max-width: 600px){
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+}

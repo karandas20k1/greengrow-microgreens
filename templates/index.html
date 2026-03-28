@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreenGrow Microgreens</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 GreenGrow Microgreens</h1>
+    <nav>
+        <a href="#products">Products</a>
+        <a href="#order">Order</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Fresh Microgreens Delivered in Assam</h2>
+    <p>Healthy | Organic | Chemical-Free</p>
+    <a href="#order" class="btn">Order Now</a>
+</section>
+
+<section id="products" class="products">
+    <h2>Our Products</h2>
+    <div class="grid">
+
+        <div class="card">
+            <h3>Wheatgrass</h3>
+            <p>Boost immunity</p>
+            <span>₹100</span>
+        </div>
+
+        <div class="card">
+            <h3>Sunflower</h3>
+            <p>High protein</p>
+            <span>₹120</span>
+        </div>
+
+        <div class="card">
+            <h3>Radish</h3>
+            <p>Good for digestion</p>
+            <span>₹110</span>
+        </div>
+
+        <div class="card">
+            <h3>Pea Shoots</h3>
+            <p>Rich in vitamins</p>
+            <span>₹130</span>
+        </div>
+
+    </div>
+</section>
+
+<section id="order" class="order">
+    <h2>Place Your Order</h2>
+    <form action="/order" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="text" name="phone" placeholder="Phone Number" required>
+
+        <select name="product">
+            <option>Wheatgrass</option>
+            <option>Sunflower</option>
+            <option>Radish</option>
+            <option>Pea Shoots</option>
+        </select>
+
+        <input type="text" name="quantity" placeholder="Quantity">
+        <textarea name="message" placeholder="Additional Message"></textarea>
+
+        <button type="submit">Submit Order</button>
+    </form>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Nalbari, Assam</p>
+    <p>📞 8099471633</p>
+    <p>📧 Karandas768@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 GreenGrow Microgreens</p>
+</footer>
+
+</body>
+</html>
